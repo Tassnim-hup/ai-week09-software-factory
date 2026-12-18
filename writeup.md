@@ -21,7 +21,7 @@ The submitted app is in `event-rsvp/`. It was generated on **bolt.new** from the
 - `npm run build` completed (Vite production build).
 - `npm run typecheck` passed (`tsc --noEmit`).
 - **Database check (read-only, against the student's Supabase project):** the `events` and `rsvps` tables respond over the REST API, and `events` contains data. The `submit_rsvp` function exists: a test call with a nonexistent event returns the app's own "Event not found" error, not a missing-function error.
-- **Not yet done:** a full browser test of create, RSVP, and the capacity count on `localhost:5173`. This is the student's next check before submission.
+- **Browser test:** the student ran the app on `localhost:5173` and confirmed create, RSVP, and the capacity count work.
 
 ## 3. Issues found and what was done
 
